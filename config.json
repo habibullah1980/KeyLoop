@@ -1,0 +1,25 @@
+{
+    "active_profile": "Default",
+    "profiles": {
+        "Default": {
+            "start_hotkey": "F4",
+            "stop_hotkey": "2",
+            "macro_keys": [
+                "7"
+            ],
+            "delay_ms": 1,
+            "repeat_infinitely": true,
+            "repeat_count": 100
+        },
+        "2": {
+            "start_hotkey": "F9",
+            "stop_hotkey": "3",
+            "macro_keys": [
+                "8"
+            ],
+            "delay_ms": 291,
+            "repeat_infinitely": true,
+            "repeat_count": 100
+        }
+    }
+}

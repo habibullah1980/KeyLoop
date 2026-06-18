@@ -1,0 +1,12 @@
+# Python build artifacts
+build/
+__pycache__/
+*.spec
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Dist / built executables (excluding landing/assets)
+dist/
